@@ -1,0 +1,4 @@
+flask
+markupsafe
+werkzeug
+pytest
